@@ -1,0 +1,11 @@
+<web-app>
+    <servlet>
+        <servlet-name>ObservacionServlet</servlet-name>
+        <servlet-class>controlador.ObservacionServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ObservacionServlet</servlet-name>
+        <url-pattern>/ObservacionServlet</url-pattern>
+    </servlet-mapping>
+</web-app>
